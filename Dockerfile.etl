@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
 # Dockerfile to run the etl pipeline and provide the sqlite database file.
-FROM hvv_los_2
+FROM airpollution
 
 CMD ["python3", "src/etl.py"]

@@ -1,4 +1,4 @@
-# hvv Case Study Los 2 Backend
+# Air Pollution - Data pipeline
 
 This project provides an API service that allows to query for statistics on air
 pollution data. The service also provides documentation on the API endpoints and
@@ -55,10 +55,10 @@ tests and one for the ETL process. The extension-less Dockerfile is the base ima
 which needs to build first, as the other Dockerfiles use it as a base.
 
 ```
-docker build -f Dockerfile -t hvv_los_2 .
-docker build -f Dockerfile.api -t hvv_los_2_api .
-docker build -f Dockerfile.test -t hvv_los_2_test .
-docker build -f Dockerfile.etl -t hvv_los_2_etl .
+docker build -f Dockerfile -t airpollution .
+docker build -f Dockerfile.api -t airpollution_api .
+docker build -f Dockerfile.test -t airpollution_test .
+docker build -f Dockerfile.etl -t airpollution_etl .
 ```
 
 Alternatively just run `./build.sh` to build all images.
@@ -70,7 +70,7 @@ a CSV file retrieved from the air pollution API and produces a "database" file. 
 has finished, it'll print `ETL process done!` to the console.
 
 ```shell
-docker run -v "./data:/app/data" hvv_los_2_etl
+docker run -v "./data:/app/data" airpollution_etl
 ```
 
 ### API Service
@@ -84,7 +84,7 @@ available on port 8000. You should then be able to reach the auto-generated
 documentation with all available endpoints at http://127.0.0.1:8000/docs.
 
 ```shell
-docker run -v "./data:/app/data" -p 8000:8000 hvv_los_2_api
+docker run -v "./data:/app/data" -p 8000:8000 airpollution_api
 ```
 
 ## Protection of the API

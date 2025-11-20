@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # A Dockerfile that uses the base image to build a container image for a FastAPI Python application.
-FROM hvv_los_2
+FROM airpollution
 
 # Switch to the non-privileged user to run the application.
 USER appuser

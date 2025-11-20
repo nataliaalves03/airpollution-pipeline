@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Dockerfile to run the tests.
-FROM hvv_los_2
+FROM airpollution
 
 # Run a container local instance of the API server, we'll run the tests against it.
 RUN sh -c "python3 -m uvicorn src.api:app --host=0.0.0.0 --port=8000 &"

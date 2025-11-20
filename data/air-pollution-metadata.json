@@ -1,0 +1,292 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataBiases": "cr:dataBiases",
+    "dataCollection": "cr:dataCollection",
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isEnumeration": "cr:isEnumeration",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "personalSensitiveInformation": "cr:personalSensitiveInformation",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "wd": "https://www.wikidata.org/wiki/"
+  },
+  "@type": "sc:Dataset",
+  "alternateName": "The air-quality during a long period of time",
+  "citeAs": "10.34740/kaggle/dsv/8526914",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Rejep H",
+    "url": "/rejeph",
+    "image": "https://storage.googleapis.com/kaggle-avatars/thumbnails/default-thumb.png"
+  },
+  "dateModified": "2024-05-27T04:58:51.71",
+  "datePublished": "2024-05-27T04:58:51.71",
+  "description": "This dataset contains information about the air quality with respect to the variety of molecules which are Nitrogen oxide (NOx), Sulphur dioxide (SO\u0432\u201A\u201A) emissions, Carbon monoxide (CO) emissions, Organic carbon (OC) emissions, Non-methane volatile organic compounds (NMVOC) emissions, Black carbon (BC) emissions and Ammonia (NH\u0432\u201A\u0453) emissions in different countries around the world from 1750 to 2022.",
+  "distribution": [
+    {
+      "contentUrl": "https://www.kaggle.com/api/v1/datasets/download/rejeph/air-pollution?datasetVersionNumber=1",
+      "contentSize": "1.673 MB",
+      "md5": "9OMP7a8QUxP7wpo\u002BttC\u002BLQ==",
+      "encodingFormat": "application/zip",
+      "@id": "archive.zip",
+      "@type": "cr:FileObject",
+      "name": "archive.zip",
+      "description": "Archive containing all the contents of the air_pollution dataset"
+    },
+    {
+      "contentUrl": "air-pollution.csv",
+      "containedIn": {
+        "@id": "archive.zip"
+      },
+      "encodingFormat": "text/csv",
+      "@id": "air-pollution.csv_fileobject",
+      "@type": "cr:FileObject",
+      "name": "air-pollution.csv",
+      "description": "This dataset contains information about the air quality with respect to the variety of molecules which are Nitrogen oxide (NOx), Sulphur dioxide (SO\u0432\u201A\u201A) emissions, Carbon monoxide (CO) emissions, Organic carbon (OC) emissions, Non-methane volatile organic compounds (NMVOC) emissions, Black carbon (BC) emissions and Ammonia (NH\u0432\u201A\u0453) emissions in different countries around the world from 1750 to 2022."
+    }
+  ],
+  "identifier": "10.34740/kaggle/dsv/8526914",
+  "includedInDataCatalog": {
+    "@type": "sc:DataCatalog",
+    "name": "Kaggle",
+    "url": "https://www.kaggle.com"
+  },
+  "isAccessibleForFree": true,
+  "keywords": [
+    "subject \u003E health and fitness \u003E health \u003E healthcare",
+    "data type \u003E categorical",
+    "geography and places \u003E global",
+    "language \u003E english",
+    "subject \u003E earth and nature \u003E physical science \u003E chemistry"
+  ],
+  "license": {
+    "@type": "sc:CreativeWork",
+    "name": "Apache 2.0",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0"
+  },
+  "name": "air_pollution",
+  "publisher": {
+    "@type": "sc:Organization",
+    "name": "Kaggle",
+    "url": "https://www.kaggle.com/organizations/kaggle",
+    "image": "https://storage.googleapis.com/kaggle-organizations/4/thumbnail.png"
+  },
+  "recordSet": [
+    {
+      "field": [
+        {
+          "dataType": [
+            "sc:Text"
+          ],
+          "source": {
+            "fileObject": {
+              "@id": "air-pollution.csv_fileobject"
+            },
+            "extract": {
+              "column": "Entity"
+            }
+          },
+          "@id": "air-pollution.csv/Entity",
+          "@type": "cr:Field",
+          "name": "Entity",
+          "description": "Global"
+        },
+        {
+          "dataType": [
+            "sc:Text"
+          ],
+          "source": {
+            "fileObject": {
+              "@id": "air-pollution.csv_fileobject"
+            },
+            "extract": {
+              "column": "Code"
+            }
+          },
+          "@id": "air-pollution.csv/Code",
+          "@type": "cr:Field",
+          "name": "Code",
+          "description": "Global"
+        },
+        {
+          "dataType": [
+            "sc:Integer"
+          ],
+          "source": {
+            "fileObject": {
+              "@id": "air-pollution.csv_fileobject"
+            },
+            "extract": {
+              "column": "Year"
+            }
+          },
+          "@id": "air-pollution.csv/Year",
+          "@type": "cr:Field",
+          "name": "Year",
+          "description": "1750-2022"
+        },
+        {
+          "dataType": [
+            "sc:Float"
+          ],
+          "source": {
+            "fileObject": {
+              "@id": "air-pollution.csv_fileobject"
+            },
+            "extract": {
+              "column": "Nitrogen oxide (NOx)"
+            }
+          },
+          "@id": "air-pollution.csv/Nitrogen\u002Boxide\u002B(NOx)",
+          "@type": "cr:Field",
+          "name": "Nitrogen oxide (NOx)",
+          "description": ""
+        },
+        {
+          "dataType": [
+            "sc:Float"
+          ],
+          "source": {
+            "fileObject": {
+              "@id": "air-pollution.csv_fileobject"
+            },
+            "extract": {
+              "column": "Sulphur dioxide (SO\u2082) emissions"
+            }
+          },
+          "@id": "air-pollution.csv/Sulphur\u002Bdioxide\u002B(SO%E2%82%82)\u002Bemissions",
+          "@type": "cr:Field",
+          "name": "Sulphur dioxide (SO\u2082) emissions",
+          "description": ""
+        },
+        {
+          "dataType": [
+            "sc:Float"
+          ],
+          "source": {
+            "fileObject": {
+              "@id": "air-pollution.csv_fileobject"
+            },
+            "extract": {
+              "column": "Carbon monoxide (CO) emissions"
+            }
+          },
+          "@id": "air-pollution.csv/Carbon\u002Bmonoxide\u002B(CO)\u002Bemissions",
+          "@type": "cr:Field",
+          "name": "Carbon monoxide (CO) emissions",
+          "description": ""
+        },
+        {
+          "dataType": [
+            "sc:Float"
+          ],
+          "source": {
+            "fileObject": {
+              "@id": "air-pollution.csv_fileobject"
+            },
+            "extract": {
+              "column": "Organic carbon (OC) emissions"
+            }
+          },
+          "@id": "air-pollution.csv/Organic\u002Bcarbon\u002B(OC)\u002Bemissions",
+          "@type": "cr:Field",
+          "name": "Organic carbon (OC) emissions",
+          "description": ""
+        },
+        {
+          "dataType": [
+            "sc:Float"
+          ],
+          "source": {
+            "fileObject": {
+              "@id": "air-pollution.csv_fileobject"
+            },
+            "extract": {
+              "column": "Non-methane volatile organic compounds (NMVOC) emissions"
+            }
+          },
+          "@id": "air-pollution.csv/Non-methane\u002Bvolatile\u002Borganic\u002Bcompounds\u002B(NMVOC)\u002Bemissions",
+          "@type": "cr:Field",
+          "name": "Non-methane volatile organic compounds (NMVOC) emissions",
+          "description": ""
+        },
+        {
+          "dataType": [
+            "sc:Float"
+          ],
+          "source": {
+            "fileObject": {
+              "@id": "air-pollution.csv_fileobject"
+            },
+            "extract": {
+              "column": "Black carbon (BC) emissions"
+            }
+          },
+          "@id": "air-pollution.csv/Black\u002Bcarbon\u002B(BC)\u002Bemissions",
+          "@type": "cr:Field",
+          "name": "Black carbon (BC) emissions",
+          "description": ""
+        },
+        {
+          "dataType": [
+            "sc:Float"
+          ],
+          "source": {
+            "fileObject": {
+              "@id": "air-pollution.csv_fileobject"
+            },
+            "extract": {
+              "column": "Ammonia (NH\u2083) emissions"
+            }
+          },
+          "@id": "air-pollution.csv/Ammonia\u002B(NH%E2%82%83)\u002Bemissions",
+          "@type": "cr:Field",
+          "name": "Ammonia (NH\u2083) emissions",
+          "description": ""
+        }
+      ],
+      "@id": "air-pollution.csv",
+      "@type": "cr:RecordSet",
+      "name": "air-pollution.csv",
+      "description": "This dataset contains information about the air quality with respect to the variety of molecules which are Nitrogen oxide (NOx), Sulphur dioxide (SO\u0432\u201A\u201A) emissions, Carbon monoxide (CO) emissions, Organic carbon (OC) emissions, Non-methane volatile organic compounds (NMVOC) emissions, Black carbon (BC) emissions and Ammonia (NH\u0432\u201A\u0453) emissions in different countries around the world from 1750 to 2022."
+    }
+  ],
+  "thumbnailUrl": "https://storage.googleapis.com/kaggle-datasets-images/5091966/8526914/2df05feedb58c1047aea3561f41a65c6/dataset-card.png?t=2024-05-27-05-36-37",
+  "url": "https://www.kaggle.com/datasets/rejeph/air-pollution/versions/1",
+  "version": 1
+}
